@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="ogGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#4D7FFF"/><stop offset="55%" stop-color="#9D4DFF"/><stop offset="100%" stop-color="#33E7FF"/>
+</linearGradient>
+<radialGradient id="ogGlow" cx="30%" cy="40%" r="60%">
+<stop offset="0%" stop-color="#4D7FFF" stop-opacity="0.35"/><stop offset="100%" stop-color="#4D7FFF" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="630" fill="#090909"/>
+<circle cx="360" cy="260" r="420" fill="url(#ogGlow)"/>
+<path d="M180 340 L230 340 L270 200 L340 460 L410 260 L460 340 L560 340" fill="none" stroke="url(#ogGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="480" font-family="'Chakra Petch', Arial, sans-serif" font-size="72" font-weight="800" fill="#F5F5F7">GamePulse PH</text>
+<text x="180" y="530" font-family="'Inter', Arial, sans-serif" font-size="30" fill="#9aa0ac">Stay Ahead. Play Smarter.</text>
+</svg>

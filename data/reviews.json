@@ -1,0 +1,119 @@
+[
+  {
+    "id": "r001",
+    "slug": "starforge-horizon-review",
+    "game": "Starforge Horizon",
+    "score": 8.4,
+    "platforms": "PC, PS5, Xbox Series",
+    "releaseDate": "2026-06-12",
+    "pros": [
+      "Breathtaking scale and star system variety",
+      "Combat systems that reward experimentation",
+      "One of the best original soundtracks this year"
+    ],
+    "cons": [
+      "Frame pacing issues on base consoles",
+      "Mid-game pacing sags for several hours",
+      "Crafting UI is needlessly cluttered"
+    ],
+    "image": "assets/img/reviews/r001.svg",
+    "reviewer": "Miguel Santos"
+  },
+  {
+    "id": "r002",
+    "slug": "ironclad-tactics-review",
+    "game": "Ironclad Tactics",
+    "score": 9.0,
+    "platforms": "PC, Switch",
+    "releaseDate": "2026-05-30",
+    "pros": [
+      "Every mission has a distinct tactical puzzle",
+      "Excellent difficulty curve",
+      "Gorgeous unit animation work"
+    ],
+    "cons": [
+      "Story takes a backseat to mechanics",
+      "No multiplayer mode at launch"
+    ],
+    "image": "assets/img/reviews/r002.svg",
+    "reviewer": "Andrea Reyes"
+  },
+  {
+    "id": "r003",
+    "slug": "wraithbound-review",
+    "game": "Wraithbound",
+    "score": 7.6,
+    "platforms": "PC, PS5, Xbox Series, Switch",
+    "releaseDate": "2026-05-02",
+    "pros": [
+      "Stunning hand-drawn art direction",
+      "Tight, responsive combat",
+      "Memorable boss encounters"
+    ],
+    "cons": [
+      "Excessive backtracking in the back half",
+      "Map can be confusing to navigate",
+      "Overstays its welcome by a few hours"
+    ],
+    "image": "assets/img/reviews/r003.svg",
+    "reviewer": "Kevin Dela Cruz"
+  },
+  {
+    "id": "r004",
+    "slug": "emberfall-chronicles-review",
+    "game": "Emberfall Chronicles",
+    "score": 8.8,
+    "platforms": "PC, PS5",
+    "releaseDate": "2026-04-18",
+    "pros": [
+      "Deceptively deep tactics layer",
+      "Charming character writing",
+      "Generous accessibility options"
+    ],
+    "cons": [
+      "Slow opening hours",
+      "Some difficulty spikes feel unfair"
+    ],
+    "image": "assets/img/reviews/r004.svg",
+    "reviewer": "Patricia Lim"
+  },
+  {
+    "id": "r005",
+    "slug": "skyline-drift-review",
+    "game": "Skyline Drift",
+    "score": 8.1,
+    "platforms": "PC, PS5, Xbox Series",
+    "releaseDate": "2026-03-22",
+    "pros": [
+      "Excellent sense of speed and drift physics",
+      "Strong cross-play implementation",
+      "Deep livery customization"
+    ],
+    "cons": [
+      "Career mode structure feels dated",
+      "Server stability issues at launch"
+    ],
+    "image": "assets/img/reviews/r005.svg",
+    "reviewer": "Josh Villanueva"
+  },
+  {
+    "id": "r006",
+    "slug": "neon-undercity-review",
+    "game": "Neon Undercity",
+    "score": 7.2,
+    "platforms": "PC, PS5, Xbox Series",
+    "releaseDate": "2026-02-14",
+    "pros": [
+      "Atmospheric cyberpunk world design",
+      "Strong voice acting throughout",
+      "Interesting branching dialogue system"
+    ],
+    "cons": [
+      "Noticeable performance dips in dense districts",
+      "Side content repeats too often",
+      "Ending feels rushed"
+    ],
+    "image": "assets/img/reviews/r006.svg",
+    "reviewer": "Rafael Uy"
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Home",
+    "news": "Pinakabagong Balita",
+    "reviews": "Mga Review",
+    "esports": "Esports",
+    "releases": "Paparating na Laro",
+    "guides": "Mga Gabay",
+    "community": "Komunidad",
+    "videos": "Mga Video",
+    "about": "Tungkol Sa Amin",
+    "contact": "Makipag-ugnayan"
+  },
+  "header": {
+    "search": "Maghanap ng artikulo",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Ang Pulso ng Gaming sa Pilipinas",
+    "title": "Manguna. Maglaro nang Mas Matalino.",
+    "lead": "Balitang video game, review, esports coverage, at gaming culture, ginawa para sa mga manlalaro sa Pilipinas at buong mundo.",
+    "cta_primary": "Basahin ang Balita",
+    "cta_secondary": "Tingnan ang Reviews",
+    "stat1_num": "40+",
+    "stat1_label": "Mga Artikulong Nailathala",
+    "stat2_num": "6",
+    "stat2_label": "Detalyadong Review",
+    "stat3_num": "10",
+    "stat3_label": "Kategorya ng Coverage"
+  },
+  "home": {
+    "trending_eyebrow": "Ngayon Lang",
+    "trending_title": "Mga Trending na Laro",
+    "latest_eyebrow": "Bagong Balita",
+    "latest_title": "Pinakabagong Balita",
+    "latest_cta": "Tingnan Lahat ng Balita",
+    "featured_eyebrow": "Pinili ng Editor",
+    "featured_title": "Featured Review",
+    "releases_eyebrow": "Markahan sa Kalendaryo",
+    "releases_title": "Paparating na Laro",
+    "editors_eyebrow": "Kurado",
+    "editors_title": "Editor's Choice",
+    "categories_eyebrow": "I-explore",
+    "categories_title": "Sikat na Kategorya",
+    "videos_eyebrow": "Panoorin",
+    "videos_title": "Mga Video ng Gaming",
+    "community_eyebrow": "Mula sa Komunidad",
+    "community_title": "Community Highlights",
+    "game_eyebrow": "Maikling Break",
+    "game_title": "Maglaro Habang Naghihintay"
+  },
+  "categories": {
+    "pc": "PC Gaming",
+    "console": "Console Gaming",
+    "mobile": "Mobile Gaming",
+    "esports": "Esports",
+    "hardware": "Hardware",
+    "reviews": "Mga Review",
+    "releases": "Bagong Laro",
+    "events": "Mga Event",
+    "community": "Komunidad",
+    "news": "Balitang Video Game",
+    "all": "Lahat"
+  },
+  "meta": {
+    "min_read": "minutong babasahin",
+    "by": "Ni",
+    "on": "Noong",
+    "read_more": "Basahin Pa",
+    "share": "I-share",
+    "related": "Kaugnay na Artikulo",
+    "platforms": "Mga Platform",
+    "release_date": "Petsa ng Paglabas",
+    "pros": "Mga Positibo",
+    "cons": "Mga Negatibo",
+    "score": "Marka"
+  },
+  "newsletter": {
+    "eyebrow": "Huwag Palampasin",
+    "title": "Ipadala ang balita sa iyong inbox",
+    "lead": "Isang email kada linggo. Walang spam, mga mahalagang balita lang.",
+    "placeholder": "ikaw@email.com",
+    "cta": "Mag-subscribe",
+    "success": "Naka-subscribe ka na! Bantayan ang iyong inbox."
+  },
+  "footer": {
+    "tagline": "Manguna. Maglaro nang Mas Matalino.",
+    "explore": "I-explore",
+    "company": "Kompanya",
+    "legal": "Legal",
+    "privacy": "Patakaran sa Privacy",
+    "terms": "Mga Tuntunin ng Serbisyo",
+    "about": "Tungkol Sa Amin",
+    "contact": "Makipag-ugnayan",
+    "rights": "Nakalaan ang lahat ng karapatan.",
+    "fictional": "Ang GamePulse PH ay isang fictional demo brand na ginawa para sa portfolio."
+  },
+  "contact": {
+    "title": "Makipag-ugnayan",
+    "lead": "May tanong, tip, o partnership idea? Padalhan kami ng mensahe.",
+    "name": "Pangalan",
+    "email": "Email",
+    "subject": "Paksa",
+    "message": "Mensahe",
+    "submit": "Ipadala ang Mensahe",
+    "success": "Naipadala na ang mensahe! Makikipag-ugnayan kami sa lalong madaling panahon."
+  },
+  "game": {
+    "title": "Star Runner",
+    "instructions": "Igalaw ang iyong spaceship gamit ang mouse, daliri, o arrow keys. Kolektahin ang mga bituin, iwasan ang mga asteroid. 6 segundo ka lang.",
+    "start": "Simulan ang Laro",
+    "score": "Score",
+    "time": "Oras",
+    "result_title": "Handa Ka Na Ba Ulit?",
+    "result_lead": "Magaling! Ito ang iyong resulta.",
+    "final_score_label": "Huling Score",
+    "play_again": "Maglaro Muli",
+    "explore_cta": "Tingnan ang Balita Ngayon"
+  },
+  "search": {
+    "placeholder": "Maghanap ng balita, review, gabay...",
+    "no_results": "Walang nahanap na resulta."
+  },
+  "404": {
+    "title": "Nawalan ng Signal",
+    "lead": "Hindi namin mahanap ang pahinang hinahanap mo. Maaaring nailipat na ito o hindi kailanman umiral.",
+    "cta": "Bumalik sa Home"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  }
+}

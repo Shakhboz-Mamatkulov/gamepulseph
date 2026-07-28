@@ -1,0 +1,569 @@
+
+<div id="confetti-canvas"></div>
+<!DOCTYPE html>
+<html lang="en" data-depth="0">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GamePulse PH — Stay Ahead. Play Smarter.</title>
+<meta name="description" content="Video game news, reviews, esports coverage, and gaming culture for the Philippines and beyond.">
+<link rel="canonical" href="https://gamepulseph.example.com/index.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#090909">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GamePulse PH — Stay Ahead. Play Smarter.">
+<meta property="og:description" content="Video game news, reviews, esports coverage, and gaming culture for the Philippines and beyond.">
+<meta property="og:image" content="https://gamepulseph.example.com/assets/img/og-image.svg">
+<meta property="og:url" content="https://gamepulseph.example.com/index.html">
+<meta property="og:site_name" content="GamePulse PH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GamePulse PH — Stay Ahead. Play Smarter.">
+<meta name="twitter:description" content="Video game news, reviews, esports coverage, and gaming culture for the Philippines and beyond.">
+<meta name="twitter:image" content="https://gamepulseph.example.com/assets/img/og-image.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GamePulse PH", "url": "https://gamepulseph.example.com", "potentialAction": {"@type": "SearchAction", "target": "https://gamepulseph.example.com/news.html?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
+</head>
+<body>
+<div id="page-loader" aria-hidden="true">
+  <svg class="loader-mark" viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="loaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#4D7FFF"/><stop offset="55%" stop-color="#9D4DFF"/><stop offset="100%" stop-color="#33E7FF"/></linearGradient></defs>
+    <path d="M6 30 L14 30 L18 14 L24 46 L30 22 L34 30 L44 30" fill="none" stroke="url(#loaderGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke-dasharray" values="0,120;120,120" dur="1.1s" repeatCount="indefinite"/>
+    </path>
+  </svg>
+</div>
+<a href="#main" class="skip-link">Skip to content</a>
+<canvas id="particles-bg" aria-hidden="true"></canvas>
+
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="GamePulse PH home">
+      <img src="assets/img/logo/logo.svg" alt="GamePulse PH logo">
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul><li><a href="index.html" data-i18n="nav.home" aria-current="page"></a></li><li><a href="news.html" data-i18n="nav.news" ></a></li><li><a href="reviews.html" data-i18n="nav.reviews" ></a></li><li><a href="esports.html" data-i18n="nav.esports" ></a></li><li><a href="releases.html" data-i18n="nav.releases" ></a></li><li><a href="guides.html" data-i18n="nav.guides" ></a></li><li><a href="community.html" data-i18n="nav.community" ></a></li><li><a href="videos.html" data-i18n="nav.videos" ></a></li><li><a href="about.html" data-i18n="nav.about" ></a></li><li><a href="contact.html" data-i18n="nav.contact" ></a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="fil">FIL</button>
+      </div>
+      <button class="search-toggle" aria-label="Open search" data-i18n-aria="header.search"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" data-i18n-aria="header.menu"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="search-overlay">
+  <button class="search-close" aria-label="Close search"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  <div class="search-box">
+    <input type="text" placeholder="Search for news, reviews, guides..." data-i18n-placeholder="search.placeholder" aria-label="Search">
+    <div class="search-results"></div>
+  </div>
+</div>
+
+<main id="main" class="page-transition">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" data-i18n="hero.eyebrow"></span>
+        <h1 data-i18n="hero.title"></h1>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <div class="hero-actions">
+          <a href="news.html" class="btn btn-primary" data-i18n="hero.cta_primary"></a>
+          <a href="reviews.html" class="btn btn-ghost" data-i18n="hero.cta_secondary"></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b data-i18n="hero.stat1_num"></b><span data-i18n="hero.stat1_label"></span></div>
+          <div class="stat"><b data-i18n="hero.stat2_num"></b><span data-i18n="hero.stat2_label"></span></div>
+          <div class="stat"><b data-i18n="hero.stat3_num"></b><span data-i18n="hero.stat3_label"></span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#4d7fff"/><stop offset="55%" stop-color="#9d4dff"/><stop offset="100%" stop-color="#33e7ff"/></linearGradient></defs>
+          <circle cx="250" cy="250" r="180" fill="none" stroke="url(#heroGrad)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="250" cy="250" r="130" fill="none" stroke="url(#heroGrad)" stroke-width="1.5" opacity="0.5"/>
+          <polygon points="250,90 380,320 120,320" fill="url(#heroGrad)" opacity="0.85"/>
+          <polygon points="250,150 320,280 180,280" fill="#090909"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="pulse-divider" aria-hidden="true"><svg width="0" height="0" style="position:absolute"><defs><linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#00ffa3"/><stop offset="100%" stop-color="#33e7ff"/></linearGradient></defs></svg>
+<svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 L200 20 L230 4 L260 36 L290 20 L1200 20"/></svg>
+</div>
+
+  <section class="tight">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow" data-i18n="home.trending_eyebrow"></span><h2 data-i18n="home.trending_title"></h2></div>
+        <div class="slider-controls">
+          <button class="slider-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+          <button class="slider-btn next" aria-label="Next"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        </div>
+      </div>
+      <div data-slider>
+        <div class="slider-track-wrap"><div class="slider-track"><a href="articles/riot-games-confirms-new-valorant-agent-arriving-next-patch.html" class="card reveal" data-cat="news">
+  <div class="card-media"><img src="assets/img/articles/a001.svg" alt="Riot Games Confirms New Valorant Agent Arriving Next Patch" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.news"></span>
+    <h3>Riot Games Confirms New Valorant Agent Arriving Next Patch</h3>
+    <p>A stealth-focused controller is set to shake up competitive lineups when the next update lands, with early testers praising the kit&#x27;s map control potential.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 27, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/nvidias-next-midrange-gpu-leak-points-to-big-ray-tracing-gai.html" class="card reveal" data-cat="hardware">
+  <div class="card-media"><img src="assets/img/articles/a006.svg" alt="NVIDIA&#x27;s Next Mid-Range GPU Leak Points to Big Ray Tracing Gains" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.hardware"></span>
+    <h3>NVIDIA&#x27;s Next Mid-Range GPU Leak Points to Big Ray Tracing Gains</h3>
+    <p>Benchmarks allegedly sourced from an internal build show ray-tracing performance nearly doubling over the previous generation&#x27;s equivalent card.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 22, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/xbox-confirms-several-firstparty-titles-coming-to-ps5-next-y.html" class="card reveal" data-cat="news">
+  <div class="card-media"><img src="assets/img/articles/a011.svg" alt="Xbox Confirms Several First-Party Titles Coming to PS5 Next Year" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.news"></span>
+    <h3>Xbox Confirms Several First-Party Titles Coming to PS5 Next Year</h3>
+    <p>In a strategy shift, Microsoft says select single-player exclusives will launch on rival platforms roughly a year after their original release.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 17, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/amds-new-handheld-chip-targets-15watt-efficiency-sweet-spot.html" class="card reveal" data-cat="hardware">
+  <div class="card-media"><img src="assets/img/articles/a016.svg" alt="AMD&#x27;s New Handheld Chip Targets 15-Watt Efficiency Sweet Spot" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.hardware"></span>
+    <h3>AMD&#x27;s New Handheld Chip Targets 15-Watt Efficiency Sweet Spot</h3>
+    <p>The chipmaker&#x27;s latest APU is designed specifically for handheld gaming PCs, promising better battery life without sacrificing frame rates.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>6 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 12, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/ubisoft-restructures-live-service-division-after-underwhelmi.html" class="card reveal" data-cat="news">
+  <div class="card-media"><img src="assets/img/articles/a021.svg" alt="Ubisoft Restructures Live Service Division After Underwhelming Launch" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.news"></span>
+    <h3>Ubisoft Restructures Live Service Division After Underwhelming Launch</h3>
+    <p>The publisher says it will consolidate several teams following disappointing sales figures for its latest online shooter.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 07, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/budget-1440p-monitors-are-finally-good-heres-what-changed.html" class="card reveal" data-cat="hardware">
+  <div class="card-media"><img src="assets/img/articles/a026.svg" alt="Budget 1440p Monitors Are Finally Good, Here&#x27;s What Changed" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.hardware"></span>
+    <h3>Budget 1440p Monitors Are Finally Good, Here&#x27;s What Changed</h3>
+    <p>Panel manufacturing improvements have pushed high refresh 1440p displays into genuinely affordable territory this year.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 02, 2026</span></span>
+    </div>
+  </div>
+</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow" data-i18n="home.latest_eyebrow"></span><h2 data-i18n="home.latest_title"></h2></div>
+        <a href="news.html" class="btn btn-ghost btn-sm" data-i18n="home.latest_cta"></a>
+      </div>
+      <div class="grid grid-4"><a href="articles/riot-games-confirms-new-valorant-agent-arriving-next-patch.html" class="card reveal" data-cat="news">
+  <div class="card-media"><img src="assets/img/articles/a001.svg" alt="Riot Games Confirms New Valorant Agent Arriving Next Patch" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.news"></span>
+    <h3>Riot Games Confirms New Valorant Agent Arriving Next Patch</h3>
+    <p>A stealth-focused controller is set to shake up competitive lineups when the next update lands, with early testers praising the kit&#x27;s map control potential.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 27, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/steam-deck-2-rumors-intensify-after-leaked-valve-job-posting.html" class="card reveal" data-cat="pc">
+  <div class="card-media"><img src="assets/img/articles/a002.svg" alt="Steam Deck 2 Rumors Intensify After Leaked Valve Job Postings" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.pc"></span>
+    <h3>Steam Deck 2 Rumors Intensify After Leaked Valve Job Postings</h3>
+    <p>Job listings referencing &#x27;next-gen handheld silicon&#x27; have fans speculating about a successor, though Valve has stayed characteristically silent.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>3 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 26, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/playstation-reveals-redesigned-dualsense-with-longer-battery.html" class="card reveal" data-cat="console">
+  <div class="card-media"><img src="assets/img/articles/a003.svg" alt="PlayStation Reveals Redesigned DualSense with Longer Battery Life" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag purple" data-i18n="categories.console"></span>
+    <h3>PlayStation Reveals Redesigned DualSense with Longer Battery Life</h3>
+    <p>Sony&#x27;s refreshed controller promises up to 40% more playtime per charge alongside subtle ergonomic tweaks praised in early hands-on impressions.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>3 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 25, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/mobile-legends-bang-bang-announces-manila-regional-finals-ve.html" class="card reveal" data-cat="mobile">
+  <div class="card-media"><img src="assets/img/articles/a004.svg" alt="Mobile Legends: Bang Bang Announces Manila Regional Finals Venue" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag cyan" data-i18n="categories.mobile"></span>
+    <h3>Mobile Legends: Bang Bang Announces Manila Regional Finals Venue</h3>
+    <p>The Philippine Arena will host thousands of fans as the region&#x27;s top squads battle for a spot at the world championship.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 24, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/blacklist-international-qualifies-for-msc-after-dominant-gro.html" class="card reveal" data-cat="esports">
+  <div class="card-media"><img src="assets/img/articles/a005.svg" alt="Blacklist International Qualifies for MSC After Dominant Group Stage" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag purple" data-i18n="categories.esports"></span>
+    <h3>Blacklist International Qualifies for MSC After Dominant Group Stage</h3>
+    <p>The Filipino MLBB powerhouse dropped just one game across group play, cementing their reputation as one of the region&#x27;s most consistent rosters.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>5 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 23, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/nvidias-next-midrange-gpu-leak-points-to-big-ray-tracing-gai.html" class="card reveal" data-cat="hardware">
+  <div class="card-media"><img src="assets/img/articles/a006.svg" alt="NVIDIA&#x27;s Next Mid-Range GPU Leak Points to Big Ray Tracing Gains" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.hardware"></span>
+    <h3>NVIDIA&#x27;s Next Mid-Range GPU Leak Points to Big Ray Tracing Gains</h3>
+    <p>Benchmarks allegedly sourced from an internal build show ray-tracing performance nearly doubling over the previous generation&#x27;s equivalent card.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 22, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/starforge-horizon-review-an-ambitious-space-epic-with-rough-.html" class="card reveal" data-cat="reviews">
+  <div class="card-media"><img src="assets/img/articles/a007.svg" alt="Starforge Horizon Review: An Ambitious Space Epic With Rough Edges" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag cyan" data-i18n="categories.reviews"></span>
+    <h3>Starforge Horizon Review: An Ambitious Space Epic With Rough Edges</h3>
+    <p>This open-world space opera nails its sense of scale but stumbles on technical performance that undercuts an otherwise gripping campaign.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 21, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/twilight-reverie-gets-official-release-date-and-collectors-e.html" class="card reveal" data-cat="releases">
+  <div class="card-media"><img src="assets/img/articles/a008.svg" alt="Twilight Reverie Gets Official Release Date and Collector&#x27;s Edition" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.releases"></span>
+    <h3>Twilight Reverie Gets Official Release Date and Collector&#x27;s Edition</h3>
+    <p>The long-awaited narrative RPG finally has a release window, alongside a collector&#x27;s edition featuring an art book and vinyl soundtrack.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 20, 2026</span></span>
+    </div>
+  </div>
+</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow" data-i18n="home.featured_eyebrow"></span>
+      <h2 data-i18n="home.featured_title" class="mb-4"></h2>
+      <a href="reviews/starforge-horizon-review.html" class="glass reveal" style="display:grid;grid-template-columns:1fr 1.2fr;overflow:hidden;">
+        <img src="assets/img/reviews/r001.svg" alt="Starforge Horizon" style="width:100%;height:100%;object-fit:cover;">
+        <div style="padding:var(--sp-6);">
+          <span class="score-badge mb-3">8.4</span>
+          <h3 style="font-size:1.6rem;margin-bottom:.5rem;">Starforge Horizon</h3>
+          <p class="mb-3">PC, PS5, Xbox Series &middot; June 12, 2026</p>
+          <span class="btn btn-primary btn-sm" data-i18n="meta.read_more"></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow" data-i18n="home.releases_eyebrow"></span>
+      <h2 data-i18n="home.releases_title" class="mb-4"></h2>
+      <div class="grid grid-3"><a href="articles/twilight-reverie-gets-official-release-date-and-collectors-e.html" class="card reveal" data-cat="releases">
+  <div class="card-media"><img src="assets/img/articles/a008.svg" alt="Twilight Reverie Gets Official Release Date and Collector&#x27;s Edition" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.releases"></span>
+    <h3>Twilight Reverie Gets Official Release Date and Collector&#x27;s Edition</h3>
+    <p>The long-awaited narrative RPG finally has a release window, alongside a collector&#x27;s edition featuring an art book and vinyl soundtrack.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 20, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/neon-undercity-delayed-to-early-next-year-for-additional-pol.html" class="card reveal" data-cat="releases">
+  <div class="card-media"><img src="assets/img/articles/a018.svg" alt="Neon Undercity Delayed to Early Next Year for &#x27;Additional Polish&#x27;" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.releases"></span>
+    <h3>Neon Undercity Delayed to Early Next Year for &#x27;Additional Polish&#x27;</h3>
+    <p>The cyberpunk detective game&#x27;s studio cited a need for more optimization time, pushing the release past the original holiday window.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>3 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 10, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/skyline-drift-confirms-crossplay-across-all-major-platforms.html" class="card reveal" data-cat="releases">
+  <div class="card-media"><img src="assets/img/articles/a028.svg" alt="Skyline Drift Confirms Cross-Play Across All Major Platforms" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.releases"></span>
+    <h3>Skyline Drift Confirms Cross-Play Across All Major Platforms</h3>
+    <p>The upcoming racer will let friends compete regardless of platform, developers confirmed in a recent community update stream.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>June 30, 2026</span></span>
+    </div>
+  </div>
+</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow" data-i18n="home.editors_eyebrow"></span>
+      <h2 data-i18n="home.editors_title" class="mb-4"></h2>
+      <div class="grid grid-4"><a href="articles/manila-games-festival-returns-this-november-with-bigger-show.html" class="card reveal" data-cat="events">
+  <div class="card-media"><img src="assets/img/articles/a009.svg" alt="Manila Games Festival Returns This November with Bigger Show Floor" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag purple" data-i18n="categories.events"></span>
+    <h3>Manila Games Festival Returns This November with Bigger Show Floor</h3>
+    <p>Organizers promise double the exhibitor space and a dedicated indie showcase hall for this year&#x27;s edition of the country&#x27;s biggest gaming expo.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 19, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/filipino-modding-community-spotlight-the-team-behind-rizals-.html" class="card reveal" data-cat="community">
+  <div class="card-media"><img src="assets/img/articles/a010.svg" alt="Filipino Modding Community Spotlight: The Team Behind Rizal&#x27;s Republic" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag cyan" data-i18n="categories.community"></span>
+    <h3>Filipino Modding Community Spotlight: The Team Behind Rizal&#x27;s Republic</h3>
+    <p>A small volunteer team has spent two years building a total conversion mod set during the Philippine revolution, and it&#x27;s finally nearing release.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>3 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 18, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/xbox-confirms-several-firstparty-titles-coming-to-ps5-next-y.html" class="card reveal" data-cat="news">
+  <div class="card-media"><img src="assets/img/articles/a011.svg" alt="Xbox Confirms Several First-Party Titles Coming to PS5 Next Year" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.news"></span>
+    <h3>Xbox Confirms Several First-Party Titles Coming to PS5 Next Year</h3>
+    <p>In a strategy shift, Microsoft says select single-player exclusives will launch on rival platforms roughly a year after their original release.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 17, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/gog-launches-preservation-program-for-classic-pc-titles.html" class="card reveal" data-cat="pc">
+  <div class="card-media"><img src="assets/img/articles/a012.svg" alt="GOG Launches Preservation Program for Classic PC Titles" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag blue" data-i18n="categories.pc"></span>
+    <h3>GOG Launches Preservation Program for Classic PC Titles</h3>
+    <p>The storefront is partnering with publishers to restore dozens of aging PC classics for compatibility with modern operating systems.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>8 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 16, 2026</span></span>
+    </div>
+  </div>
+</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow" data-i18n="home.categories_eyebrow"></span>
+      <h2 data-i18n="home.categories_title" class="mb-4"></h2>
+      <div class="grid grid-4"><a href="news.html#pc" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag blue" data-i18n="categories.pc"></span>
+    </a><a href="news.html#console" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag purple" data-i18n="categories.console"></span>
+    </a><a href="news.html#mobile" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag cyan" data-i18n="categories.mobile"></span>
+    </a><a href="news.html#esports" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag purple" data-i18n="categories.esports"></span>
+    </a><a href="news.html#hardware" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag blue" data-i18n="categories.hardware"></span>
+    </a><a href="news.html#releases" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag blue" data-i18n="categories.releases"></span>
+    </a><a href="news.html#events" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag purple" data-i18n="categories.events"></span>
+    </a><a href="news.html#community" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag cyan" data-i18n="categories.community"></span>
+    </a><a href="news.html#news" class="glass reveal" style="padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;">
+      <span class="tag blue" data-i18n="categories.news"></span>
+    </a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow" data-i18n="home.videos_eyebrow"></span>
+      <h2 data-i18n="home.videos_title" class="mb-4"></h2>
+      <div class="grid grid-3"><div class="card reveal">
+      <div class="card-media" style="display:flex;align-items:center;justify-content:center;background:var(--surface-2);">
+        <span style="width:56px;height:56px;border-radius:50%;background:var(--grad-main);display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg></span>
+      </div>
+      <div class="card-body"><h3>Top 10 Esports Moments This Month</h3><p>The clutch plays, the upsets, the moments PH fans are still talking about.</p></div>
+    </div><div class="card reveal">
+      <div class="card-media" style="display:flex;align-items:center;justify-content:center;background:var(--surface-2);">
+        <span style="width:56px;height:56px;border-radius:50%;background:var(--grad-main);display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg></span>
+      </div>
+      <div class="card-body"><h3>Hardware Corner: Budget Builds That Actually Perform</h3><p>We test three sub-40k builds against the latest AAA releases.</p></div>
+    </div><div class="card reveal">
+      <div class="card-media" style="display:flex;align-items:center;justify-content:center;background:var(--surface-2);">
+        <span style="width:56px;height:56px;border-radius:50%;background:var(--grad-main);display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg></span>
+      </div>
+      <div class="card-body"><h3>Behind the Scenes: Manila Games Festival</h3><p>A look at what it takes to put on the country&#x27;s biggest gaming expo.</p></div>
+    </div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow" data-i18n="home.community_eyebrow"></span>
+      <h2 data-i18n="home.community_title" class="mb-4"></h2>
+      <div class="grid grid-3"><a href="articles/filipino-modding-community-spotlight-the-team-behind-rizals-.html" class="card reveal" data-cat="community">
+  <div class="card-media"><img src="assets/img/articles/a010.svg" alt="Filipino Modding Community Spotlight: The Team Behind Rizal&#x27;s Republic" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag cyan" data-i18n="categories.community"></span>
+    <h3>Filipino Modding Community Spotlight: The Team Behind Rizal&#x27;s Republic</h3>
+    <p>A small volunteer team has spent two years building a total conversion mod set during the Philippine revolution, and it&#x27;s finally nearing release.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>3 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 18, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/how-one-cebu-guild-built-a-5000member-mmo-community-from-scr.html" class="card reveal" data-cat="community">
+  <div class="card-media"><img src="assets/img/articles/a020.svg" alt="How One Cebu Guild Built a 5,000-Member MMO Community From Scratch" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag cyan" data-i18n="categories.community"></span>
+    <h3>How One Cebu Guild Built a 5,000-Member MMO Community From Scratch</h3>
+    <p>What started as a small Discord server has grown into one of the region&#x27;s most active in-game communities, with its own charity events.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>4 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>July 08, 2026</span></span>
+    </div>
+  </div>
+</a><a href="articles/fanmade-tagalog-localization-patch-for-classic-rpg-goes-vira.html" class="card reveal" data-cat="community">
+  <div class="card-media"><img src="assets/img/articles/a030.svg" alt="Fan-Made Tagalog Localization Patch for Classic RPG Goes Viral" loading="lazy"></div>
+  <div class="card-body">
+    <span class="tag cyan" data-i18n="categories.community"></span>
+    <h3>Fan-Made Tagalog Localization Patch for Classic RPG Goes Viral</h3>
+    <p>A hobbyist translator&#x27;s fan patch has racked up thousands of downloads, reigniting conversation about local-language game support.</p>
+    <div class="meta-row">
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg><span>7 <span data-i18n="meta.min_read"></span></span></span>
+      <span class="meta-item"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>June 28, 2026</span></span>
+    </div>
+  </div>
+</a></div>
+    </div>
+  </section>
+
+  <section class="game-section tight">
+    <div class="container">
+      <span class="eyebrow" data-i18n="home.game_eyebrow"></span>
+      <h2 data-i18n="home.game_title" class="mb-4"></h2>
+      <p class="mb-4" data-i18n="game.instructions" style="max-width:50ch;margin-inline:auto;"></p>
+      <div class="game-frame">
+        <div class="game-hud"><span><span data-i18n="game.score"></span>: <span data-score>0</span></span><span><span data-i18n="game.time"></span>: <span data-time>6.0s</span></span></div>
+        <canvas></canvas>
+        <div class="game-start-overlay">
+          <h3 data-i18n="game.title"></h3>
+          <button class="btn btn-primary game-start-btn" data-i18n="game.start"></button>
+        </div>
+        <div class="game-result-overlay">
+          <h3 data-i18n="game.result_title"></h3>
+          <p data-i18n="game.result_lead"></p>
+          <p><span data-i18n="game.final_score_label"></span>: <strong data-final-score>0</strong></p>
+          <div class="flex gap-3" style="justify-content:center;flex-wrap:wrap;">
+            <button class="btn btn-ghost btn-sm" data-play-again data-i18n="game.play_again"></button>
+            <a class="btn btn-primary btn-sm" data-game-cta data-i18n="game.explore_cta" href="news.html"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="container">
+      <div class="newsletter reveal">
+        <div>
+          <span class="eyebrow" data-i18n="newsletter.eyebrow"></span>
+          <h3 data-i18n="newsletter.title"></h3>
+          <p data-i18n="newsletter.lead"></p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" required data-i18n-placeholder="newsletter.placeholder" placeholder="you@email.com" aria-label="Email">
+          <button type="submit" class="btn btn-primary" data-i18n="newsletter.cta"></button>
+        </form>
+      </div>
+      <p class="form-status" style="text-align:center;margin-top:1rem;"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/img/logo/logo.svg" alt="GamePulse PH" style="height:28px;margin-bottom:1rem;">
+        <p data-i18n="footer.tagline" style="max-width:32ch;"></p>
+        <div class="footer-social"><a href="#" aria-label="facebook"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1z"/></svg></a><a href="#" aria-label="twitter"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 5.9c-.7.3-1.5.6-2.3.7a4 4 0 0 0 1.8-2.2 8 8 0 0 1-2.5 1 4 4 0 0 0-6.9 3.6A11.4 11.4 0 0 1 3.7 4.7a4 4 0 0 0 1.2 5.3 4 4 0 0 1-1.8-.5v.1a4 4 0 0 0 3.2 3.9 4 4 0 0 1-1.8.1 4 4 0 0 0 3.7 2.8A8 8 0 0 1 2 17.6a11.3 11.3 0 0 0 6.1 1.8c7.3 0 11.3-6.1 11.3-11.3v-.5A8 8 0 0 0 22 5.9z"/></svg></a><a href="#" aria-label="youtube"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10 9 16 12 10 15 10 9"/></svg></a><a href="#" aria-label="discord"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01M15 12h.01M8 6.5c3.5-1 4.5-1 8 0M6 8c-2 3.5-2.5 6.5-2 9.5 2 1.5 4 2.3 6 2.5l1-2M18 8c2 3.5 2.5 6.5 2 9.5-2 1.5-4 2.3-6 2.5l-1-2"/></svg></a></div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.explore"></h4>
+        <ul><li><a href="index.html" data-i18n="nav.home"></a></li><li><a href="news.html" data-i18n="nav.news"></a></li><li><a href="reviews.html" data-i18n="nav.reviews"></a></li><li><a href="esports.html" data-i18n="nav.esports"></a></li><li><a href="releases.html" data-i18n="nav.releases"></a></li><li><a href="guides.html" data-i18n="nav.guides"></a></li><li><a href="community.html" data-i18n="nav.community"></a></li><li><a href="videos.html" data-i18n="nav.videos"></a></li></ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.company"></h4>
+        <ul>
+          <li><a href="about.html" data-i18n="footer.about"></a></li>
+          <li><a href="contact.html" data-i18n="footer.contact"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.legal"></h4>
+        <ul>
+          <li><a href="privacy.html" data-i18n="footer.privacy"></a></li>
+          <li><a href="terms.html" data-i18n="footer.terms"></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> GamePulse PH. <span data-i18n="footer.rights"></span></span>
+      <span data-i18n="footer.fictional" style="opacity:0.7;"></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/particles.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
+<script src="assets/js/minigame.js"></script>

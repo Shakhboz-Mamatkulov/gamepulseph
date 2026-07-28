@@ -1,0 +1,59 @@
+:root {
+  /* Color */
+  --bg: #090909;
+  --surface: #151515;
+  --surface-2: #1c1c1f;
+  --surface-3: #232327;
+  --border: rgba(255,255,255,0.08);
+  --border-strong: rgba(255,255,255,0.14);
+  --text: #f5f5f7;
+  --text-muted: #9aa0ac;
+  --text-faint: #666b76;
+
+  --blue: #4d7fff;
+  --purple: #9d4dff;
+  --cyan: #33e7ff;
+  --pulse: #00ffa3;      /* signature "live" accent */
+  --danger: #ff4d6d;
+  --gold: #ffc24d;
+
+  --grad-main: linear-gradient(135deg, var(--blue) 0%, var(--purple) 55%, var(--cyan) 100%);
+  --grad-pulse: linear-gradient(90deg, var(--pulse), var(--cyan));
+  --grad-glow: radial-gradient(circle, rgba(77,127,255,0.25) 0%, rgba(77,127,255,0) 70%);
+
+  /* Type */
+  --font-display: 'Chakra Petch', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  --fs-1: clamp(2.5rem, 5vw + 1rem, 5rem);
+  --fs-2: clamp(1.8rem, 3vw + 1rem, 3rem);
+  --fs-3: clamp(1.4rem, 2vw + 0.5rem, 2rem);
+  --fs-4: 1.25rem;
+  --fs-5: 1rem;
+  --fs-6: 0.85rem;
+
+  /* Spacing */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 1rem;
+  --sp-4: 1.5rem;
+  --sp-5: 2.5rem;
+  --sp-6: 4rem;
+  --sp-7: 6rem;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-glow: 0 0 40px rgba(77,127,255,0.15);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --container: 1280px;
+  --header-h: 76px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}

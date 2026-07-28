@@ -1,0 +1,16 @@
+{
+  "name": "GamePulse PH",
+  "short_name": "GamePulse",
+  "description": "Stay Ahead. Play Smarter.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

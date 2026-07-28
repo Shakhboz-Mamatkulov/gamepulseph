@@ -1,0 +1,17 @@
+<svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#4D7FFF"/><stop offset="55%" stop-color="#9D4DFF"/><stop offset="100%" stop-color="#33E7FF"/>
+</linearGradient>
+</defs>
+<g>
+<path d="M6 30 L14 30 L18 14 L24 46 L30 22 L34 30 L44 30" fill="none" stroke="url(#logoGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="6" cy="30" r="3" fill="#33E7FF"/>
+<circle cx="44" cy="30" r="3" fill="#4D7FFF"/>
+</g>
+<text x="54" y="38" font-family="'Chakra Petch', 'Arial Narrow', sans-serif" font-size="26" font-weight="700" fill="#F5F5F7" letter-spacing="0.5">GamePulse</text>
+<text x="54" y="38" font-family="'Chakra Petch', 'Arial Narrow', sans-serif" font-size="26" font-weight="700" fill="url(#logoGrad)" letter-spacing="0.5" opacity="0.001">GamePulse</text>
+<text x="205" y="24" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#0d0d10">PH</text>
+<rect x="199" y="10" width="30" height="18" rx="4" fill="url(#logoGrad)"/>
+<text x="205" y="24" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#0d0d10">PH</text>
+</svg>

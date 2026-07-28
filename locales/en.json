@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Home",
+    "news": "Latest News",
+    "reviews": "Reviews",
+    "esports": "Esports",
+    "releases": "Upcoming Releases",
+    "guides": "Guides",
+    "community": "Community",
+    "videos": "Videos",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "header": {
+    "search": "Search articles",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Philippines' Gaming Pulse",
+    "title": "Stay Ahead. Play Smarter.",
+    "lead": "Video game news, reviews, esports coverage, and gaming culture, built for players across the Philippines and beyond.",
+    "cta_primary": "Read Latest News",
+    "cta_secondary": "Browse Reviews",
+    "stat1_num": "40+",
+    "stat1_label": "Articles Published",
+    "stat2_num": "6",
+    "stat2_label": "In-Depth Reviews",
+    "stat3_num": "10",
+    "stat3_label": "Coverage Categories"
+  },
+  "home": {
+    "trending_eyebrow": "Right Now",
+    "trending_title": "Trending Games",
+    "latest_eyebrow": "Fresh Off The Wire",
+    "latest_title": "Latest News",
+    "latest_cta": "View All News",
+    "featured_eyebrow": "Editor's Pick",
+    "featured_title": "Featured Review",
+    "releases_eyebrow": "Mark Your Calendar",
+    "releases_title": "Upcoming Releases",
+    "editors_eyebrow": "Curated",
+    "editors_title": "Editor's Choice",
+    "categories_eyebrow": "Explore",
+    "categories_title": "Popular Categories",
+    "videos_eyebrow": "Watch",
+    "videos_title": "Gaming Videos",
+    "community_eyebrow": "From The Community",
+    "community_title": "Community Highlights",
+    "game_eyebrow": "Quick Break",
+    "game_title": "Play While You Wait"
+  },
+  "categories": {
+    "pc": "PC Gaming",
+    "console": "Console Gaming",
+    "mobile": "Mobile Gaming",
+    "esports": "Esports",
+    "hardware": "Hardware",
+    "reviews": "Reviews",
+    "releases": "Game Releases",
+    "events": "Gaming Events",
+    "community": "Community",
+    "news": "Video Game News",
+    "all": "All"
+  },
+  "meta": {
+    "min_read": "min read",
+    "by": "By",
+    "on": "On",
+    "read_more": "Read More",
+    "share": "Share",
+    "related": "Related Articles",
+    "platforms": "Platforms",
+    "release_date": "Release Date",
+    "pros": "Pros",
+    "cons": "Cons",
+    "score": "Score"
+  },
+  "newsletter": {
+    "eyebrow": "Never Miss A Beat",
+    "title": "Get the pulse delivered to your inbox",
+    "lead": "One weekly email. No spam, just the stories that matter.",
+    "placeholder": "you@email.com",
+    "cta": "Subscribe",
+    "success": "You're subscribed! Watch your inbox."
+  },
+  "footer": {
+    "tagline": "Stay Ahead. Play Smarter.",
+    "explore": "Explore",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "about": "About Us",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "fictional": "GamePulse PH is a fictional demo brand created for portfolio purposes."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "lead": "Questions, tips, or partnership ideas? Send us a message.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Send Message",
+    "success": "Message sent! We'll get back to you soon."
+  },
+  "game": {
+    "title": "Star Runner",
+    "instructions": "Move your ship with your mouse, finger, or arrow keys. Collect stars, dodge asteroids. You've got 6 seconds.",
+    "start": "Start Game",
+    "score": "Score",
+    "time": "Time",
+    "result_title": "Ready for More?",
+    "result_lead": "Nice flying! Here's how you did.",
+    "final_score_label": "Final Score",
+    "play_again": "Play Again",
+    "explore_cta": "Explore Today's News"
+  },
+  "search": {
+    "placeholder": "Search for news, reviews, guides...",
+    "no_results": "No results found."
+  },
+  "404": {
+    "title": "Signal Lost",
+    "lead": "We couldn't find the page you're looking for. It may have been moved or never existed.",
+    "cta": "Back to Home"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  }
+}
